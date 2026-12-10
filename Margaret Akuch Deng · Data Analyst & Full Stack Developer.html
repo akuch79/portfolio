@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Margaret Akuch Deng · Data Analyst & Full Stack Developer</title>
+<meta name="claude:search" content="Professional portfolio website for a data analyst and full stack developer. Includes a profile photo, about section, skills grouped by data analytics and full stack, a clean-analyze-visualize-decide workflow, featured projects and contact links. Modern multi-page design with separate Home, About, Skills, Projects and Contact pages with light and dark themes, like a developer resume site.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{--bg:#f6f8fa;--fg:#0f172a;--muted:#5b6678;--card:#fff;--line:#e2e8f0;--a1:#0e7490;--a2:#f59e0b;--soft:#e0f2f7;--shadow:0 10px 30px rgba(15,23,42,.08);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1220;--fg:#e8edf5;--muted:#9aa7bb;--card:#121a2b;--line:#222d44;--a1:#22d3ee;--a2:#fbbf24;--soft:#10304a;--shadow:0 10px 30px rgba(0,0,0,.4)}}
+:root[data-theme="dark"]{--bg:#0b1220;--fg:#e8edf5;--muted:#9aa7bb;--card:#121a2b;--line:#222d44;--a1:#22d3ee;--a2:#fbbf24;--soft:#10304a;--shadow:0 10px 30px rgba(0,0,0,.4)}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--a1)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 85%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:21;background:var(--bg)}
+.bar{display:flex;justify-content:space-between;align-items:center;min-height:64px;flex-wrap:wrap;gap:4px 14px;padding:6px 0}.view{display:none}.view.on{display:block;animation:fi .35s ease}@keyframes fi{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.bar nav a.on{color:var(--a1);font-weight:700}a.card{display:block}
+.logo{font-weight:800;font-size:19px;letter-spacing:-.02em}.logo{display:inline-flex;align-items:center;gap:10px}.logo img{width:40px;height:40px;border-radius:50%;object-fit:cover;border:2px solid var(--a1)}
+.logo span{color:var(--a1)}
+.bar nav a{margin-left:22px;color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:500}
+.bar nav a:hover{color:var(--a1)}
+.hero{display:grid;grid-template-columns:1fr;gap:48px;align-items:center;padding:72px 0 64px}
+.eyebrow{display:inline-block;padding:6px 14px;border-radius:99px;background:var(--soft);color:var(--a1);font-size:13px;font-weight:600;letter-spacing:.02em}
+h1{font-size:clamp(34px,5.4vw,58px);line-height:1.08;letter-spacing:-.03em;margin:18px 0 16px;font-weight:800}
+h1 em{font-style:normal;background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--muted);max-width:640px;margin:0 0 26px}
+.btn{display:inline-block;padding:13px 26px;border-radius:10px;background:var(--a1);color:#fff;text-decoration:none;font-weight:600;margin:0 10px 10px 0;box-shadow:var(--shadow)}
+.btn.alt{background:var(--card);color:var(--fg);border:1px solid var(--line);box-shadow:none}
+.stats{display:flex;gap:36px;flex-wrap:wrap;margin-top:22px}
+.stats b{display:block;font-size:26px;font-weight:800}
+.stats span{font-size:13.5px;color:var(--muted)}
+.photo{position:relative;width:100%;max-width:360px;margin:0 0 0 auto;justify-self:end}
+.photo::before{content:"";position:absolute;inset:14px -14px -14px 14px;border-radius:24px;background:linear-gradient(135deg,var(--a1),var(--a2));opacity:.9}
+.photo img{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 12%;border-radius:24px;display:block;border:5px solid var(--bg);box-shadow:var(--shadow)}
+.badge{position:absolute;z-index:2;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:12px;padding:8px 14px;font-size:13px;font-weight:600}
+.badge.b1{left:-26px;bottom:34px}.badge.b2{right:-20px;top:26px}
+section{padding:64px 0}
+.kicker{color:var(--a1);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+h2{font-size:clamp(26px,3.6vw,36px);letter-spacing:-.02em;margin:6px 0 10px;font-weight:800}
+.sub{color:var(--muted);max-width:620px;margin:0 0 34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:var(--shadow);transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.ico{width:46px;height:46px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:22px;margin-bottom:14px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0 0 14px;color:var(--muted);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--soft);color:var(--a1);padding:4px 12px;border-radius:99px;font-size:13px;font-weight:600}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;counter-reset:s}
+.step{position:relative;padding:22px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.step::before{counter-increment:s;content:"0" counter(s);font-size:34px;font-weight:800;background:linear-gradient(90deg,var(--a1),var(--a2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.step h3{margin:4px 0;font-size:17px}.step p{margin:0;color:var(--muted);font-size:14.5px}
+.proj .top{height:8px;border-radius:99px;background:linear-gradient(90deg,var(--a1),var(--a2));margin-bottom:18px}
+.proj .impact{font-size:14px;font-weight:600;color:var(--fg);margin:0 0 14px}
+.proj a{font-weight:600;font-size:14.5px;text-decoration:none}
+.about{display:grid;grid-template-columns:1.3fr .7fr;gap:34px;align-items:start}
+.about p{color:var(--muted);margin:0 0 14px}
+.facts{list-style:none;margin:0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+.facts li{padding:9px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.facts li:last-child{border:0}.facts b{display:block;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.cta{text-align:center;padding:56px 24px;border-radius:24px;background:linear-gradient(135deg,#0e7490,#0b3b5c);color:#fff}
+.cta h2{color:#fff}.cta p{color:#cfe8f0;max-width:520px;margin:0 auto 24px}
+.cta .btn{background:#fff;color:#0b3b5c}.cta .btn.alt{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+footer{padding:34px 0;color:var(--muted);font-size:14px;text-align:center}
+@media(max-width:780px){.hero,.about{grid-template-columns:1fr}.hero{padding-top:40px}.photo{order:0;max-width:250px;margin:8px 0 0 auto}.bar nav a{margin-left:10px;font-size:13px}.logo{font-size:15px}.badge.b1{left:-10px}.badge.b2{right:-8px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap bar"><a class="logo" href="#home" style="text-decoration:none;color:inherit"><img src="data:image/jpeg;base64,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" alt="Margaret Akuch Deng">Margaret Akuch Deng<span>.</span></a><nav><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></div></header>
+<main class="wrap">
+<div class="view" data-v="home">
+<div class="hero">
+<div>
+<span class="eyebrow">Data Analyst · Full Stack Developer</span>
+<h1>Turning <em>data</em> into decisions and ideas into <em>products</em>.</h1>
+<p class="lead">I clean, analyse and visualise data, then build the web applications that put those insights in people’s hands, from raw dataset to deployed product.</p>
+<a class="btn" href="#projects">View my work</a><a class="btn alt" href="#contact">Contact me</a>
+<div class="stats"><div><b>10+</b><span>Projects delivered</span></div><div><b>2-in-1</b><span>Analytics + engineering</span></div><div><b>End-to-end</b><span>Data to deployment</span></div></div>
+</div>
+
+</div>
+
+<section>
+<span class="kicker">Workflow</span><h2>How I work with data</h2><p class="sub">A simple, repeatable process that turns messy information into confident decisions.</p>
+<div class="steps"><div class="step"><h3>Clean data</h3><p>Fix gaps, duplicates and errors so the numbers can be trusted.</p></div><div class="step"><h3>Analyse data</h3><p>Explore patterns and test questions with SQL, Python and statistics.</p></div><div class="step"><h3>Visualise results</h3><p>Craft dashboards in Power BI and the web that tell a clear story.</p></div><div class="step"><h3>Make decisions</h3><p>Deliver insights and tools that teams can act on straight away.</p></div></div>
+</section><section><span class="kicker">Explore</span><h2>Take a look around</h2><div class="grid">
+<a class="card" href="#about" style="text-decoration:none;color:inherit"><div class="ico">👋</div><h3>About me</h3><p>My story, focus and background.</p></a>
+<a class="card" href="#skills" style="text-decoration:none;color:inherit"><div class="ico">🧰</div><h3>Skills</h3><p>Data analytics and full stack toolkit.</p></a>
+<a class="card" href="#projects" style="text-decoration:none;color:inherit"><div class="ico">📁</div><h3>Projects</h3><p>Featured work and my GitHub.</p></a>
+<a class="card" href="#contact" style="text-decoration:none;color:inherit"><div class="ico">✉️</div><h3>Contact</h3><p>Let’s talk about your project.</p></a></div></section></div>
+<div class="view" data-v="about"><section>
+<div class="about">
+<div><span class="kicker">About</span><h2>Analyst’s mind, developer’s toolkit</h2>
+<p>I’m a data analyst and full stack developer who enjoys the whole journey: understanding the question, wrangling the data, telling the story with clear visuals, and building the tools that make it usable for everyone.</p>
+<p>I also care about teaching and community, helping others build digital and data skills. Replace this text with your own story, education and goals.</p></div>
+<ul class="facts"><li><b>Focus</b>Data analytics &amp; web development</li><li><b>Education</b>Professional certificates</li><li><b>Languages</b>English</li><li><b>Availability</b>Open to roles &amp; freelance</li></ul>
+</div>
+</section></div>
+<div class="view" data-v="skills"><section>
+<span class="kicker">Skills</span><h2>Technical toolkit</h2><p class="sub">Everything I use to take a project from raw data to a live application.</p>
+<div class="grid">
+<div class="card"><div class="ico">📈</div><h3>Data analysis</h3><p>Cleaning, exploring and modelling data.</p><div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">SQL</span><span class="chip">Excel</span><span class="chip">Statistics</span><span class="chip">ETL</span></div></div>
+<div class="card"><div class="ico">📊</div><h3>Visualisation &amp; BI</h3><p>Dashboards and data storytelling.</p><div class="chips"><span class="chip">Power BI</span><span class="chip">Tableau</span><span class="chip">Matplotlib</span><span class="chip">Seaborn</span><span class="chip">Plotly</span></div></div>
+<div class="card"><div class="ico">🎨</div><h3>Frontend</h3><p>Responsive, accessible interfaces.</p><div class="chips"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span><span class="chip">React</span><span class="chip">Tailwind</span></div></div>
+<div class="card"><div class="ico">⚙️</div><h3>Backend</h3><p>APIs and server-side logic.</p><div class="chips"><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">Django / Flask</span><span class="chip">REST APIs</span><span class="chip">JWT Auth</span></div></div>
+<div class="card"><div class="ico">🗄️</div><h3>Databases</h3><p>Design, querying and optimisation.</p><div class="chips"><span class="chip">MySQL</span><span class="chip">MongoDB</span><span class="chip">Data modelling</span></div></div>
+<div class="card"><div class="ico">🚀</div><h3>Tools &amp; delivery</h3><p>Shipping and maintaining work.</p><div class="chips"><span class="chip">Git &amp; GitHub</span><span class="chip">Docker</span><span class="chip">CI/CD</span><span class="chip">AWS</span><span class="chip">Jupyter</span></div></div>
+</div>
+</section></div>
+<div class="view" data-v="projects"><section>
+<span class="kicker">Projects</span><h2>Featured work</h2><p class="sub">A selection of projects that combine analytics and engineering. Every project I have worked on is available on my GitHub.</p><p style="margin:-14px 0 30px"><a class="btn" href="https://github.com/akuch79?tab=repositories">Browse all projects on GitHub →</a></p>
+<div class="grid">
+<div class="card proj"><div class="top"></div><h3>Sales Insights Dashboard</h3><p>Cleaned 500k+ transactions with Python and SQL, then built an interactive Power BI dashboard on regional revenue trends.</p><p class="impact">Impact: surfaced top-performing regions in minutes</p><div class="chips" style="margin-bottom:14px"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Power BI</span></div><a href="https://github.com/akuch79?tab=repositories">View on GitHub →</a></div>
+<div class="card proj"><div class="top"></div><h3>Full Stack Analytics App</h3><p>React frontend with a Node/Express API and MongoDB that lets teams upload CSV files and explore charts instantly.</p><p class="impact">Impact: self-service reporting for non-technical staff</p><div class="chips" style="margin-bottom:14px"><span class="chip">React</span><span class="chip">Node.js</span><span class="chip">MongoDB</span></div><a href="https://github.com/akuch79?tab=repositories">View on GitHub →</a></div>
+<div class="card proj"><div class="top"></div><h3>Customer Churn Prediction</h3><p>Built and compared classification models, then served predictions through a Flask API with a simple web interface.</p><p class="impact">Impact: flagged at-risk customers early</p><div class="chips" style="margin-bottom:14px"><span class="chip">scikit-learn</span><span class="chip">Flask</span><span class="chip">Docker</span></div><a href="https://github.com/akuch79?tab=repositories">View on GitHub →</a></div>
+</div>
+</section></div>
+<div class="view" data-v="contact"><section>
+<div class="cta"><h2>Let’s build something together</h2><p>Open to data analytics roles, full stack projects and collaborations. I’d love to hear from you.</p><a class="btn" href="mailto:margaretakuch2019@gmail.com">margaretakuch2019@gmail.com</a><a class="btn alt" href="tel:+254794090379">+254 794 090 379</a><a class="btn alt" href="https://www.linkedin.com/in/margaret-akuch-deng">LinkedIn</a><a class="btn alt" href="https://github.com/akuch79">GitHub</a></div>
+</section></div>
+</main>
+<footer>© 2026 Margaret Akuch Deng · Data Analyst &amp; Full Stack Developer</footer>
+<script>
+(function(){var n=["home","about","skills","projects","contact"];
+function show(){var h=(location.hash||"").slice(1);if(n.indexOf(h)<0)h="home";
+document.querySelectorAll(".view").forEach(function(v){v.classList.toggle("on",v.dataset.v===h)});
+document.querySelectorAll("header.top nav a").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+h)});
+window.scrollTo(0,0)}
+window.addEventListener("hashchange",show);show()})();
+</script>
+</body>
+</html>
